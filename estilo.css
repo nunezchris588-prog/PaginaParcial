@@ -1,0 +1,25 @@
+.carousel-img{
+    height: 940px;
+    object-fit: cover;
+}
+
+#Sobrelaescuela{
+    margin-bottom: 25px;
+}
+#titutlonoticias{
+    margin-top: 25px;
+}
+#Noticias{
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+.imagen-carta{
+    height: 300px;
+    object-fit: cover;
+}
+#MVV{
+    margin-bottom: 400px;
+}
+body{
+    background: linear-gradient(to bottom, #f8f9fa, #c7cc9f);
+}
